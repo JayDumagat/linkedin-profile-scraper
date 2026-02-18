@@ -70,7 +70,7 @@ linkedin-scraper/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/linkedin-scraper.git
+git clone https://github.com/JayDumagat/linkedin-profile-scraper.git
 cd linkedin-scraper
 ```
 
