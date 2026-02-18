@@ -1,0 +1,43 @@
+2026-02-18 13:08:49 | INFO | [scraper] Loaded 9 usernames from usernames.txt
+2026-02-18 13:08:49 | INFO | [scraper] Targets identified: 9 profiles.
+2026-02-18 13:08:50 | INFO | [scraper] Initializing Browser (Headless: True)
+2026-02-18 13:08:50 | DEBUG | [scraper] Browser context created successfully.
+2026-02-18 13:08:50 | INFO | [scraper] [1/9] Scraping: https://www.linkedin.com/in/williamhgates
+2026-02-18 13:08:51 | DEBUG | [scraper] Cached robots.txt for https://www.linkedin.com
+2026-02-18 13:08:51 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/williamhgates
+2026-02-18 13:09:01 | DEBUG | [scraper] Successfully parsed profile: Bill Gates
+2026-02-18 13:09:01 | INFO | [scraper] Successfully scraped: Bill Gates
+2026-02-18 13:09:05 | INFO | [scraper] [2/9] Scraping: https://www.linkedin.com/in/satyanadella
+2026-02-18 13:09:05 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/satyanadella
+2026-02-18 13:09:13 | DEBUG | [scraper] Successfully parsed profile: Satya Nadella
+2026-02-18 13:09:13 | INFO | [scraper] Successfully scraped: Satya Nadella
+2026-02-18 13:09:17 | INFO | [scraper] [3/9] Scraping: https://www.linkedin.com/in/reidhoffman
+2026-02-18 13:09:17 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/reidhoffman
+2026-02-18 13:09:25 | DEBUG | [scraper] Successfully parsed profile: Reid Hoffman
+2026-02-18 13:09:25 | INFO | [scraper] Successfully scraped: Reid Hoffman
+2026-02-18 13:09:28 | INFO | [scraper] [4/9] Scraping: https://www.linkedin.com/in/rbranson
+2026-02-18 13:09:28 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/rbranson
+2026-02-18 13:09:36 | DEBUG | [scraper] Successfully parsed profile: Richard Branson
+2026-02-18 13:09:36 | INFO | [scraper] Successfully scraped: Richard Branson
+2026-02-18 13:09:40 | INFO | [scraper] [5/9] Scraping: https://www.linkedin.com/in/mary-barra
+2026-02-18 13:09:40 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/mary-barra
+2026-02-18 13:09:46 | DEBUG | [scraper] Successfully parsed profile: Mary Barra
+2026-02-18 13:09:46 | INFO | [scraper] Successfully scraped: Mary Barra
+2026-02-18 13:09:48 | INFO | [scraper] [6/9] Scraping: https://www.linkedin.com/in/jeffweiner08
+2026-02-18 13:09:48 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/jeffweiner08
+2026-02-18 13:09:55 | DEBUG | [scraper] Successfully parsed profile: Jeff Weiner
+2026-02-18 13:09:55 | INFO | [scraper] Successfully scraped: Jeff Weiner
+2026-02-18 13:09:59 | INFO | [scraper] [7/9] Scraping: https://www.linkedin.com/in/mark-cuban
+2026-02-18 13:09:59 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/mark-cuban
+2026-02-18 13:10:00 | ERROR | [scraper] HTTP 404 Error for https://www.linkedin.com/in/mark-cuban
+2026-02-18 13:10:00 | WARNING | [scraper] No data returned for https://www.linkedin.com/in/mark-cuban
+2026-02-18 13:10:02 | INFO | [scraper] [8/9] Scraping: https://www.linkedin.com/in/ginnirometty
+2026-02-18 13:10:02 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/ginnirometty
+2026-02-18 13:10:12 | DEBUG | [scraper] Successfully parsed profile: Ginni Rometty
+2026-02-18 13:10:12 | INFO | [scraper] Successfully scraped: Ginni Rometty
+2026-02-18 13:10:15 | INFO | [scraper] [9/9] Scraping: https://www.linkedin.com/in/roslansky
+2026-02-18 13:10:15 | DEBUG | [scraper] [1/3] Navigating to https://www.linkedin.com/in/roslansky
+2026-02-18 13:10:15 | ERROR | [scraper] HTTP 404 Error for https://www.linkedin.com/in/roslansky
+2026-02-18 13:10:15 | WARNING | [scraper] No data returned for https://www.linkedin.com/in/roslansky
+2026-02-18 13:10:16 | INFO | [scraper] Successfully saved CSV to output\csv\billionaires_profile.csv
+2026-02-18 13:10:16 | INFO | [scraper] Successfully exported 7 profiles.

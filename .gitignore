@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+output/session/
+temp_session/
+*.lock
+
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
